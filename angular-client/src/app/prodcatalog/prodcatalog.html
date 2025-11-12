@@ -1,0 +1,46 @@
+<div class="container-fluid bg-black">
+    <h4 class="text-center">Product Catalogs</h4>
+
+    <div class="card-group">
+
+    @for (product of products; track product.id) {
+        <div class="col-md-4">
+        <div class="card mx-1 mt-2">
+          <img src="{{product.productpicture}}" class="card-img-top" alt="Product Image">
+          <div class="card-body card-body-height bg-brown">
+            <h5 class="card-title">Descriptions</h5>
+            <p class="card-text">{{product.descriptions}}</p>
+          </div>
+          <div class="card-footer">
+            <p class="card-text text-danger"><span class="text-dark">PRICE :</span>&nbsp;<strong>{{toDecimal(product.sellprice)}}</strong></p>
+          </div>  
+        </div>
+    </div>
+    }
+
+    
+    </div>    
+    @if (totpage > 1) {
+    <nav aria-label="Page navigation example">
+        <ul class="pagination mt-2">
+          <li class="page-item"><a (click)="lastPage($event)" class="page-link" href="#">Last</a></li>
+          <li class="page-item"><a (click)="prevPage($event)" class="page-link" href="#">Previous</a></li>
+          <li class="page-item"><a (click)="nextPage($event)" class="page-link" href="#">Next</a></li>
+          <li class="page-item"><a (click)="firstPage($event)" class="page-link" href="#">First</a></li>
+          <li class="page-item page-link text-danger">Page&nbsp;{{page}} of&nbsp;{{totpage}}</li>
+
+        </ul>
+      </nav>
+    }
+    <div>&nbsp;&nbsp;&nbsp;Total Recors : {{totalrecs}}</div>
+
+</div>
+@if (totpage > 1) {
+  <app-footer></app-footer>
+
+} @else {
+  <div class="fixed-bottom">
+    <app-footer></app-footer>
+  </div>
+
+}

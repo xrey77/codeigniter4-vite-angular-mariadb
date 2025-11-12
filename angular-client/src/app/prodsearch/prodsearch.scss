@@ -1,0 +1,33 @@
+ body, html {
+    width: 100vw;   // 100% of the viewport width
+    min-height: 100vh; // Minimum height of 100% of the viewport height
+    max-height: 200vh; // Minimum height of 100% of the viewport height
+    background-color: black !important;
+    object-fit: contain;
+}
+
+.bg-black-90 {
+    position: relative;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 90vh !important;
+    background-color: rgb(26, 24, 24) !important;
+}
+
+.bg-black-100 {
+    position: inherit;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-color: black !important;
+}
+
+.ml-10 {
+    margin-left: 50px !important;
+}
+.bg-brown {
+    height: 15vh !important;
+    background-color: rgb(101, 72, 72);
+    color: white;
+}
